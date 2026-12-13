@@ -119,7 +119,7 @@ llm:
     enabled: true
     save_frequency: 50
   gemini:
-    api_key: AIzaSyCPP8VMJfGStFgKy_EM2KPgDjX7pdnC8II
+    api_key: YOUR_GEMINI_API_KEY_HERE
     model: gemini-2.0-flash-exp
   models:
     candidate_generation:
